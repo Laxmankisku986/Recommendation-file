@@ -1,0 +1,9 @@
+Movie_ID,Movie_Title,Movie_Genre,Movie_Language,Movie_Budget,Movie_Popularity,Movie_Release_Date,Movie_Revenue,Movie_Runtime,Movie_Vote,Movie_Vote_Count
+1,Four Rooms,"Crime, Comedy",en,4000000,22.87623,09-12-1995,4300000,98,6.5,530
+2,Star Wars,"Adventure, Action, Science Fiction",en,11000000,126.393695,25-05-1977,775398007,121,8.1,6624
+3,Finding Nemo,"Animation, Family",en,94000000,85.688789,30-05-2003,940335536,100,7.6,6122
+4,Inception,"Sci-Fi, Thriller",en,160000000,150.234567,16-07-2010,829895144,148,8.8,22100
+5,The Dark Knight,"Action, Crime",en,185000000,180.876543,18-07-2008,1004558444,152,9.0,24500
+6,Titanic,"Romance, Drama",en,200000000,145.234567,19-12-1997,2187463944,195,7.8,32000
+7,Avengers: Endgame,"Action, Sci-Fi",en,356000000,300.876543,26-04-2019,2797800564,181,8.4,75000
+8,The Matrix,"Sci-Fi, Action",en,63000000,120.54321,31-03-1999,466364845,136,8.7,16500
